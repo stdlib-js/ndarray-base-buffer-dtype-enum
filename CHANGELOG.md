@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-21)
+## Unreleased (2026-12-30)
+
+<section class="features">
+
+### Features
+
+-   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049)
+
+</section>
+
+<!-- /.features -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - **feat:** add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049) _(by harshitazzz)_
 -   [`3116666`](https://github.com/stdlib-js/stdlib/commit/3116666b3e530b2e6fb161924ae4c43cdf02905b) - **docs:** correct TSDoc across `ndarray` TypeScript declarations [(#12635)](https://github.com/stdlib-js/stdlib/pull/12635) _(by Philipp Burckhardt, Athan Reines)_
 
 </details>
@@ -24,10 +35,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   harshitazzz
 
 </section>
 
